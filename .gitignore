@@ -1,0 +1,18 @@
+# Xcode 用户数据
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# SwiftPM / 构建产物
+.build/
+.swiftpm/configuration/registries.json
+*.app
+*.ipa
+*.dSYM/
+*.xcarchive
+
+# 本地日志与临时文件
+ios/*.jsonl
+mac/MacProbe/*.jsonl
+.DS_Store
+.workbuddy/

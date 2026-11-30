@@ -1,0 +1,455 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0497EEECB1C3E842EC90F703 /* MacDivinationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A31ED8B933182CDDB1385028 /* MacDivinationStore.swift */; };
+		05F3B28EBEB612EF8D87CABF /* fx_line.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA3F11523C8D5C82C846CA87 /* fx_line.wav */; };
+		09A4D6E096CAE55987D0B816 /* ProbeLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9659C8A4A3BA85E279520418 /* ProbeLogger.swift */; };
+		1EC367AD06C00E979C97F8B9 /* MacDebugStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 123032CA7E1E648539FDD7D7 /* MacDebugStore.swift */; };
+		30D2F1C20BC1E4200B0C8000 /* DivinationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B66BF9560C09B20FC76F8E7 /* DivinationEngine.swift */; };
+		32E0B8342B9933898B8CEE7C /* AirPodsBroadcastProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CD1AF54682E47562593B7C /* AirPodsBroadcastProbe.swift */; };
+		38EE4D0E083BBB99BC74865B /* ImpactAudioProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF92EB2756F51B62F31662E8 /* ImpactAudioProbe.swift */; };
+		39A5FF39E606EDA339F98E8A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5DDFA7F52E5E3A5D9EE8A919 /* Assets.xcassets */; };
+		3C9A518233FDF9089BF21EFF /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6D819E3AAE04C4EB6F46251 /* App.swift */; };
+		443A6B1D8C51462EC199EFF5 /* MacDivinationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCED94625D7483A020F82409 /* MacDivinationView.swift */; };
+		4B7204E4C05A08094FFE8092 /* TossCalibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF09B03891291BCF06E136B /* TossCalibration.swift */; };
+		59FAB899291D3EECA22B83B2 /* GestureRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA3ACC20912210B640F4C3E1 /* GestureRecognizer.swift */; };
+		693A783CB466E30483B5C767 /* HeadphoneMotionProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A98E914CA15231ECEB88C4A /* HeadphoneMotionProbe.swift */; };
+		6C7E74AE2401B223C1298E15 /* SignalChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBFF7FCF9FBF4F364360133 /* SignalChart.swift */; };
+		7E354BA66BFDC62DAA77680B /* MacCastHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7B352FF7351F67F2BFE82A /* MacCastHistoryView.swift */; };
+		824309161420ABE4185789BF /* ActionSensitivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58D792E0DB114F38C628C0EE /* ActionSensitivity.swift */; };
+		8BB9977338FCC0471007400C /* MacSystemBatteryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C9E7698B397F9A44E9E782 /* MacSystemBatteryProbe.swift */; };
+		95A215704FB0F491250FA4F9 /* TossMotionDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F71BF47C2571A0B7D2702208 /* TossMotionDetector.swift */; };
+		97D1C3285DE14E881364C32C /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 179BF01F09C972AAF9F8B6C9 /* DesignSystem.swift */; };
+		A1C5B171AAC56E3AC9130F67 /* CastSessionLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C4BE94AB2DEA25AF8F0A91 /* CastSessionLogger.swift */; };
+		AC716B291AC8D6A64084BECF /* ReplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3681A9A6D05473D24DFE8632 /* ReplayView.swift */; };
+		B789A005C4B23C88EC18CE22 /* PhoneMotionProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82385E9639AEF8401550312 /* PhoneMotionProbe.swift */; };
+		CB57C77BD4C7CAA9CA8526D6 /* HexagramDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFF83F13AF4B1393E68581BA /* HexagramDetail.swift */; };
+		EBB36C62257299F1AE96BDD6 /* MacDebugView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE437E99792E7E8FE46F7117 /* MacDebugView.swift */; };
+		EBFD2D164D2A92FAD607156F /* GestureCalibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3BE128E91AB5D1D90EA9F55 /* GestureCalibration.swift */; };
+		EFF934BC4307381FC42C5056 /* ImpactSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A41A4CE8EA9B9CAD6EE2B28C /* ImpactSettings.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		123032CA7E1E648539FDD7D7 /* MacDebugStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDebugStore.swift; sourceTree = "<group>"; };
+		179BF01F09C972AAF9F8B6C9 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		1BF09B03891291BCF06E136B /* TossCalibration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TossCalibration.swift; sourceTree = "<group>"; };
+		3681A9A6D05473D24DFE8632 /* ReplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplayView.swift; sourceTree = "<group>"; };
+		3A98E914CA15231ECEB88C4A /* HeadphoneMotionProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphoneMotionProbe.swift; sourceTree = "<group>"; };
+		3B66BF9560C09B20FC76F8E7 /* DivinationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DivinationEngine.swift; sourceTree = "<group>"; };
+		58D792E0DB114F38C628C0EE /* ActionSensitivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionSensitivity.swift; sourceTree = "<group>"; };
+		5DDFA7F52E5E3A5D9EE8A919 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		76C9E7698B397F9A44E9E782 /* MacSystemBatteryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSystemBatteryProbe.swift; sourceTree = "<group>"; };
+		9659C8A4A3BA85E279520418 /* ProbeLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeLogger.swift; sourceTree = "<group>"; };
+		9F7B352FF7351F67F2BFE82A /* MacCastHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCastHistoryView.swift; sourceTree = "<group>"; };
+		A31ED8B933182CDDB1385028 /* MacDivinationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDivinationStore.swift; sourceTree = "<group>"; };
+		A3BE128E91AB5D1D90EA9F55 /* GestureCalibration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureCalibration.swift; sourceTree = "<group>"; };
+		A41A4CE8EA9B9CAD6EE2B28C /* ImpactSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpactSettings.swift; sourceTree = "<group>"; };
+		AA3F11523C8D5C82C846CA87 /* fx_line.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = fx_line.wav; sourceTree = "<group>"; };
+		BA3ACC20912210B640F4C3E1 /* GestureRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureRecognizer.swift; sourceTree = "<group>"; };
+		BCED94625D7483A020F82409 /* MacDivinationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDivinationView.swift; sourceTree = "<group>"; };
+		CCBFF7FCF9FBF4F364360133 /* SignalChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalChart.swift; sourceTree = "<group>"; };
+		CF92EB2756F51B62F31662E8 /* ImpactAudioProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpactAudioProbe.swift; sourceTree = "<group>"; };
+		CFF83F13AF4B1393E68581BA /* HexagramDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HexagramDetail.swift; sourceTree = "<group>"; };
+		D1C4BE94AB2DEA25AF8F0A91 /* CastSessionLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastSessionLogger.swift; sourceTree = "<group>"; };
+		D1CD1AF54682E47562593B7C /* AirPodsBroadcastProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirPodsBroadcastProbe.swift; sourceTree = "<group>"; };
+		D9BA5DE0419B49E8B19B555F /* AirPodsWorkbench.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AirPodsWorkbench.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE437E99792E7E8FE46F7117 /* MacDebugView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDebugView.swift; sourceTree = "<group>"; };
+		E6D819E3AAE04C4EB6F46251 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		E82385E9639AEF8401550312 /* PhoneMotionProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneMotionProbe.swift; sourceTree = "<group>"; };
+		F71BF47C2571A0B7D2702208 /* TossMotionDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TossMotionDetector.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05C852E491F8C6CE3185A7DC /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B674A91CE03CA2B74B5BFF82 /* AirPodsProbeKit */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		18069D7596869AEA9ACB6296 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5DDFA7F52E5E3A5D9EE8A919 /* Assets.xcassets */,
+				AA3F11523C8D5C82C846CA87 /* fx_line.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		180FC6947D870009F922975F /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				E3CFA2AEC44F5D9DB04F299C /* AirPodsProbeApp */,
+				7315BA01E9A8CE0A68A260F9 /* AirPodsProbeKit */,
+			);
+			path = ios;
+			sourceTree = "<group>";
+		};
+		2BFCEEB39B6C22DCB4CAEE27 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E6D819E3AAE04C4EB6F46251 /* App.swift */,
+				9F7B352FF7351F67F2BFE82A /* MacCastHistoryView.swift */,
+				123032CA7E1E648539FDD7D7 /* MacDebugStore.swift */,
+				DE437E99792E7E8FE46F7117 /* MacDebugView.swift */,
+				A31ED8B933182CDDB1385028 /* MacDivinationStore.swift */,
+				BCED94625D7483A020F82409 /* MacDivinationView.swift */,
+				76C9E7698B397F9A44E9E782 /* MacSystemBatteryProbe.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		553EAA11D3B57012CE799603 = {
+			isa = PBXGroup;
+			children = (
+				FC1463D41D0C4C38AD821F33 /* AirPodsSensorExplorer-clean */,
+				18069D7596869AEA9ACB6296 /* Resources */,
+				2BFCEEB39B6C22DCB4CAEE27 /* Sources */,
+				A5C67FC9DB6691AAAE004A61 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7315BA01E9A8CE0A68A260F9 /* AirPodsProbeKit */ = {
+			isa = PBXGroup;
+			children = (
+				05C852E491F8C6CE3185A7DC /* Sources */,
+			);
+			path = AirPodsProbeKit;
+			sourceTree = "<group>";
+		};
+		A5C67FC9DB6691AAAE004A61 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D9BA5DE0419B49E8B19B555F /* AirPodsWorkbench.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B674A91CE03CA2B74B5BFF82 /* AirPodsProbeKit */ = {
+			isa = PBXGroup;
+			children = (
+				D1CD1AF54682E47562593B7C /* AirPodsBroadcastProbe.swift */,
+				3A98E914CA15231ECEB88C4A /* HeadphoneMotionProbe.swift */,
+				CF92EB2756F51B62F31662E8 /* ImpactAudioProbe.swift */,
+				E82385E9639AEF8401550312 /* PhoneMotionProbe.swift */,
+				9659C8A4A3BA85E279520418 /* ProbeLogger.swift */,
+			);
+			path = AirPodsProbeKit;
+			sourceTree = "<group>";
+		};
+		E3CFA2AEC44F5D9DB04F299C /* AirPodsProbeApp */ = {
+			isa = PBXGroup;
+			children = (
+				58D792E0DB114F38C628C0EE /* ActionSensitivity.swift */,
+				D1C4BE94AB2DEA25AF8F0A91 /* CastSessionLogger.swift */,
+				179BF01F09C972AAF9F8B6C9 /* DesignSystem.swift */,
+				3B66BF9560C09B20FC76F8E7 /* DivinationEngine.swift */,
+				A3BE128E91AB5D1D90EA9F55 /* GestureCalibration.swift */,
+				BA3ACC20912210B640F4C3E1 /* GestureRecognizer.swift */,
+				CFF83F13AF4B1393E68581BA /* HexagramDetail.swift */,
+				A41A4CE8EA9B9CAD6EE2B28C /* ImpactSettings.swift */,
+				3681A9A6D05473D24DFE8632 /* ReplayView.swift */,
+				CCBFF7FCF9FBF4F364360133 /* SignalChart.swift */,
+				1BF09B03891291BCF06E136B /* TossCalibration.swift */,
+				F71BF47C2571A0B7D2702208 /* TossMotionDetector.swift */,
+			);
+			path = AirPodsProbeApp;
+			sourceTree = "<group>";
+		};
+		FC1463D41D0C4C38AD821F33 /* AirPodsSensorExplorer-clean */ = {
+			isa = PBXGroup;
+			children = (
+				180FC6947D870009F922975F /* ios */,
+			);
+			name = "AirPodsSensorExplorer-clean";
+			path = ../..;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4CD8FB91B26097CA1B98F422 /* AirPodsWorkbench */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 747551560F16FE32F04F857F /* Build configuration list for PBXNativeTarget "AirPodsWorkbench" */;
+			buildPhases = (
+				BEF2FD54F2B94830090793DF /* Sources */,
+				F6E73E39B80F853F862CF3E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AirPodsWorkbench;
+			packageProductDependencies = (
+			);
+			productName = AirPodsWorkbench;
+			productReference = D9BA5DE0419B49E8B19B555F /* AirPodsWorkbench.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F469F90241D067640B7A4E13 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4CD8FB91B26097CA1B98F422 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 97FC9778F6BD03AF01FB8A7D /* Build configuration list for PBXProject "AirPodsWorkbench" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 553EAA11D3B57012CE799603;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A5C67FC9DB6691AAAE004A61 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4CD8FB91B26097CA1B98F422 /* AirPodsWorkbench */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F6E73E39B80F853F862CF3E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39A5FF39E606EDA339F98E8A /* Assets.xcassets in Resources */,
+				05F3B28EBEB612EF8D87CABF /* fx_line.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BEF2FD54F2B94830090793DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				824309161420ABE4185789BF /* ActionSensitivity.swift in Sources */,
+				32E0B8342B9933898B8CEE7C /* AirPodsBroadcastProbe.swift in Sources */,
+				3C9A518233FDF9089BF21EFF /* App.swift in Sources */,
+				A1C5B171AAC56E3AC9130F67 /* CastSessionLogger.swift in Sources */,
+				97D1C3285DE14E881364C32C /* DesignSystem.swift in Sources */,
+				30D2F1C20BC1E4200B0C8000 /* DivinationEngine.swift in Sources */,
+				EBFD2D164D2A92FAD607156F /* GestureCalibration.swift in Sources */,
+				59FAB899291D3EECA22B83B2 /* GestureRecognizer.swift in Sources */,
+				693A783CB466E30483B5C767 /* HeadphoneMotionProbe.swift in Sources */,
+				CB57C77BD4C7CAA9CA8526D6 /* HexagramDetail.swift in Sources */,
+				38EE4D0E083BBB99BC74865B /* ImpactAudioProbe.swift in Sources */,
+				EFF934BC4307381FC42C5056 /* ImpactSettings.swift in Sources */,
+				7E354BA66BFDC62DAA77680B /* MacCastHistoryView.swift in Sources */,
+				1EC367AD06C00E979C97F8B9 /* MacDebugStore.swift in Sources */,
+				EBB36C62257299F1AE96BDD6 /* MacDebugView.swift in Sources */,
+				0497EEECB1C3E842EC90F703 /* MacDivinationStore.swift in Sources */,
+				443A6B1D8C51462EC199EFF5 /* MacDivinationView.swift in Sources */,
+				8BB9977338FCC0471007400C /* MacSystemBatteryProbe.swift in Sources */,
+				B789A005C4B23C88EC18CE22 /* PhoneMotionProbe.swift in Sources */,
+				09A4D6E096CAE55987D0B816 /* ProbeLogger.swift in Sources */,
+				AC716B291AC8D6A64084BECF /* ReplayView.swift in Sources */,
+				6C7E74AE2401B223C1298E15 /* SignalChart.swift in Sources */,
+				4B7204E4C05A08094FFE8092 /* TossCalibration.swift in Sources */,
+				95A215704FB0F491250FA4F9 /* TossMotionDetector.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		19887BC6F3197162D56C44DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sensorexplorer.AirPodsWorkbench;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Debug;
+		};
+		6BE582421EBC2089C7120D50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sensorexplorer.AirPodsWorkbench;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Release;
+		};
+		7DD05EB773BBF3E4D83FF2E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9E3042673D59EA4FE3858874 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		747551560F16FE32F04F857F /* Build configuration list for PBXNativeTarget "AirPodsWorkbench" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19887BC6F3197162D56C44DC /* Debug */,
+				6BE582421EBC2089C7120D50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97FC9778F6BD03AF01FB8A7D /* Build configuration list for PBXProject "AirPodsWorkbench" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DD05EB773BBF3E4D83FF2E4 /* Debug */,
+				9E3042673D59EA4FE3858874 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F469F90241D067640B7A4E13 /* Project object */;
+}

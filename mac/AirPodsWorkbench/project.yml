@@ -1,0 +1,51 @@
+name: AirPodsWorkbench
+options:
+  bundleIdPrefix: com.sensorexplorer
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+targets:
+  AirPodsWorkbench:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/App.swift
+      - path: Sources/MacDivinationStore.swift
+      - path: Sources/MacDivinationView.swift
+      - path: Sources/MacDebugStore.swift
+      - path: Sources/MacDebugView.swift
+      - path: Sources/MacCastHistoryView.swift
+      - path: Sources/MacSystemBatteryProbe.swift
+      - path: ../../ios/AirPodsProbeKit/Sources/AirPodsProbeKit
+        excludes:
+          - KeepAliveProbe.swift
+          - AudioRouteProbe.swift
+      - path: ../../ios/AirPodsProbeApp/DivinationEngine.swift
+      - path: ../../ios/AirPodsProbeApp/DesignSystem.swift
+      - path: ../../ios/AirPodsProbeApp/SignalChart.swift
+      - path: ../../ios/AirPodsProbeApp/ReplayView.swift
+      - path: ../../ios/AirPodsProbeApp/CastSessionLogger.swift
+      - path: ../../ios/AirPodsProbeApp/ImpactSettings.swift
+      - path: ../../ios/AirPodsProbeApp/ActionSensitivity.swift
+      - path: ../../ios/AirPodsProbeApp/GestureRecognizer.swift
+      - path: ../../ios/AirPodsProbeApp/GestureCalibration.swift
+      - path: ../../ios/AirPodsProbeApp/TossMotionDetector.swift
+      - path: ../../ios/AirPodsProbeApp/TossCalibration.swift
+      - path: ../../ios/AirPodsProbeApp/HexagramDetail.swift
+      - path: Resources/Assets.xcassets
+        buildPhase: resources
+      - path: Resources/fx_line.wav
+        buildPhase: resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleName: 掷耳问卦
+        NSMotionUsageDescription: 读取 AirPods 的运动数据以识别起卦动作；数据仅在本机处理，不上传。
+        NSMicrophoneUsageDescription: 采集掷下瞬间的落地声作为起卦变量；音频只在本机计算声压峰值，不录制、不上传。
+        NSBluetoothAlwaysUsageDescription: 扫描 AirPods 广播以在首页显示型号与大致电量；仅读取广播，不连接、不录音、不上传。
+    settings:
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_IDENTITY: "-"
+      SUPPORTED_PLATFORMS: macosx
