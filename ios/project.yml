@@ -1,0 +1,34 @@
+name: AirPodsSensorExplorer
+options:
+  bundleIdPrefix: com.sensorexplorer
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+targets:
+  AirPodsProbeApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: AirPodsProbeApp
+        excludes:
+          - Info.plist
+      - path: AirPodsProbeKit/Sources/AirPodsProbeKit
+      - path: DesignSystem
+    resources:
+      - path: AirPodsProbeApp/Resources
+    info:
+      path: AirPodsProbeApp/Info.plist
+      properties:
+        CFBundleDisplayName: 掷耳问卦
+        NSMotionUsageDescription: 读取 AirPods 的运动数据以识别起卦动作；数据仅在本机处理，不上传。
+        NSMicrophoneUsageDescription: 采集掷下瞬间的落地声作为起卦变量；音频只在本机计算声压峰值，不录制、不上传。
+        NSBluetoothAlwaysUsageDescription: 扫描 AirPods 广播以在首页显示型号与大致电量；仅读取广播，不连接、不录音、不上传。
+        UILaunchScreen: {}
+    settings:
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      CODE_SIGN_STYLE: Automatic
+      TARGETED_DEVICE_FAMILY: "1"
+      SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+      # 真机编译时在 Signing & Capabilities 里选自己的 Team，或在此填入 Team ID
+      DEVELOPMENT_TEAM: ""
