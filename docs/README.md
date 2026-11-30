@@ -1,8 +1,8 @@
 # 掷耳问卦 · AirPods Sensor Explorer
 
-用 AirPods 运动数据起卦的双端应用（iOS + macOS）。AirPods Pro 2 是当前验证设备，不限定为该型号。
+把耳机动作与落地声变成六爻卦象的双端应用（iOS + macOS）。AirPods Pro 2 是当前验证设备，不限定为该型号。
 
-**只用公开 API**：CoreMotion（耳机姿态）、AVAudioEngine（落地声压峰值，不录音）、AVAudioSession / 系统蓝牙信息（连接状态）、CoreBluetooth（0x07 广播，仅底层诊断）。不使用 AAP / L2CAP 私有协议，不需要越狱。
+从耳机姿态识别起卦动作，用落地声压峰值参与掷下定爻；不录音、不上传，也不需要额外硬件。
 
 ## 三种起卦方式
 
@@ -14,7 +14,13 @@
 
 六步动作共九种：点头、侧倾、摇头、甩动、抬手、翻转、掷下、回盒、落定。每种动作都有独立敏感度（灵敏 / 标准 / 稳定），在右下角悬浮调试入口的设置里分别调节。结果页展示六爻、卦名、白话卦意、逐爻采集证据与回放曲线。
 
-> 数据真实性：左右耳电量、佩戴状态没有公开 API，App 不显示估算值；macOS 顶部只显示「系统蓝牙设备名 + 连接状态」。私有 AAP / L2CAP、IOBluetooth 私有框架、Continuity 广播密钥解密与越狱方案不进主链路。
+> 数据真实性：左右耳电量、佩戴状态不显示估算值；macOS 顶部只显示「系统蓝牙设备名 + 连接状态」。
+
+## 界面预览
+
+| iPhone（模拟器） | macOS |
+|---|---|
+| ![iPhone 首页](screenshots/01-ios-home.png) | ![macOS 首页](screenshots/02-macos-home.png) |
 
 ## 快速开始
 
